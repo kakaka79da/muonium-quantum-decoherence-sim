@@ -1,3 +1,13 @@
+[project]
+name = "muonium-quantum-decoherence-sim"
+version = "0.1.0"
+description = "Hybrid Geant4 + Density Matrix simulation of muonium quantum superposition, interference, and decoherence"
+requires-python = ">=3.10"
+authors = [
+  {name = "Byeongjin Kwon", email = "kakaka79da@users.noreply.github.com"},
+  {name = "Minho Kang", email = "kakaka79da@users.noreply.github.com"},
+]
+
 [tool.pytest.ini_options]
 pythonpath = ["."]
 addopts = "-q"

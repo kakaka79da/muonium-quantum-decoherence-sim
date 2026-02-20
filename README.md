@@ -60,7 +60,10 @@ python -m quantum_module sweep --config configs/default.yaml
 ## 👨‍🔬 Authors
 
 **Byeongjin Kwon** (@kakaka79da)  
-**Minho Kang** (@kakaka79da)
+Muonium quantum superposition/decoherence modeling, hybrid simulation framework
+
+**Minho Kang** (@kakaka79da)  
+Quantum system architecture, interferometer scenario design, research direction
 
 Affiliation: Independent Research Project
 
