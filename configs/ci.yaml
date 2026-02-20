@@ -1,0 +1,38 @@
+beam:
+  auto_generate: true
+  n_particles: 2500
+  mean_energy_mev: 0.15
+  sigma_energy_mev: 0.02
+  divergence_mrad: 0.8
+  L: 0.005
+  tau_us: 2.2
+  seed: 7
+
+paths:
+  beam_csv: geant4_output/beam_data.csv
+  output_dir: outputs_ci
+
+simulation:
+  seed: 77
+  g: 9.81
+  tau: 2.2e-6
+  d: 1.0e-7
+  L: 0.005
+  T_phi: 6.0e-6
+  sigma_phi: 0.1
+  N: 1200
+  x_min: -4.0e-7
+  x_max: 4.0e-7
+  x_points: 120
+
+sweeps:
+  d_values: [9.0e-8, 1.0e-7]
+  L_values: [0.004, 0.005]
+  T_phi_values: [2.0e-6, 8.0e-6]
+  sigma_phi_values: [0.0, 0.15]
+  N_values: [800]
+
+visualization:
+  geometry_samples: 40
+  geometry_vertical_scale: 300000.0
+  gif_frames: 10

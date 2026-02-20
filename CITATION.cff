@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "muonium-quantum-decoherence-sim"
+message: "If you use this software, please cite it using the metadata below."
+version: 0.1.0
+type: software
+authors:
+  - family-names: Kwon
+    given-names: Byeongjin
+    alias: kakaka79da
+    affiliation: Independent Research Project
+  - family-names: Kang
+    given-names: Minho
+    alias: kakaka79da
+    affiliation: Independent Research Project
+license: Apache-2.0
+repository-code: "https://github.com/kakaka79da/muonium-quantum-decoherence-sim"
+abstract: >
+  Hybrid Geant4 + density matrix simulation of muonium quantum superposition,
+  interference, and decoherence with interactive 3D visualization.
